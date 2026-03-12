@@ -1,0 +1,40 @@
+{
+  "name": "url-shortener-backend",
+  "version": "1.0.0",
+  "description": "Production-ready URL shortener backend with Express, MongoDB, and Redis.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "lint": "eslint .",
+    "check": "node --check src/server.js"
+  },
+  "keywords": [
+    "url-shortener",
+    "express",
+    "mongodb",
+    "redis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.10.1",
+    "morgan": "^1.10.0",
+    "nanoid": "^3.3.8",
+    "redis": "^4.7.0",
+    "validator": "^13.15.15"
+  },
+  "devDependencies": {
+    "eslint": "^9.20.1",
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
